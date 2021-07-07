@@ -1,5 +1,5 @@
 # Welcome to the Bioinformatics Research Network Training Stuff
 
-* Biology
+* [Biology](Biology Training)
 * Statistics
 * Software Development
