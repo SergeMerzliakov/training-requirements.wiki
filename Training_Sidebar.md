@@ -1,6 +1,6 @@
 [Training Home](Home)
 
-Biology FAQ
+[Biology FAQ]
 
 Statistics FAQ
 
