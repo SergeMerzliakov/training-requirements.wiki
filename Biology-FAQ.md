@@ -6,6 +6,6 @@ Ask Henry
 
 Ask Henry
 
-### Do relativistic speeds affect mitosis of chipmunk lung cells?
+### Do relativistic speeds affect mitosis in chipmunk lung cells?
 
 Ask Henry
