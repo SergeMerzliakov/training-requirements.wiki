@@ -1,4 +1,4 @@
-Biology FAQ
+[Training Home](Home)
 
 [R Tips](R-Tips)
 
