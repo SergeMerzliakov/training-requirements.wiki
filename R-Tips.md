@@ -9,7 +9,8 @@ learn stuff
 
 ## Code Conventions
 
-Some great Perl code. If you can figure it out, please let us know!
+Some great Perl code with a possible Unified Field Theory inside it. If you can figure it out, please let us know!
+The world needs clean fusion-based power.
 
 `@P=split//,".URRUU\c8R";@d=split//,"\nrekcah xinU / lreP rehtona tsuJ";sub p{
 @p{"r$p","u$p"}=(P,P);pipe"r$p","u$p";++$p;($q*=2)+=$f=!fork;map{$P=$P[$f^ord
